@@ -1,0 +1,54 @@
+/* Styles globaux */
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #0F172A;
+  color: #FFFFFF;
+}
+
+:root {
+  --primary: #007BFF;
+  --secondary: #40E0D0;
+  --accent: #7B1FA2;
+  --background: #0F172A;
+  --background-lighter: #1E293B;
+  --text: #FFFFFF;
+  --text-muted: #94A3B8;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Scrollbar personnalisé */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0F172A;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, #007BFF, #40E0D0);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(to bottom, #0069d9, #30c9c0);
+}
+
+/* Scrollbar pour Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #007BFF #0F172A;
+}
+
+/* Selection text */
+::selection {
+  background-color: #40E0D0;
+  color: #0F172A;
+}
